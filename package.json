@@ -1,0 +1,14 @@
+{
+  "name": "ai-learning-platform",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "从零理解 AI：交互式学习平台（纯静态，无构建步骤）",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "verify": "node tools/verify.mjs",
+    "qa": "node tools/qa.mjs",
+    "build": "node tools/build_dist.mjs",
+    "bench": "python tools/pytorch_cpu.py --json tools/measured.json && node tools/make_measured.mjs"
+  }
+}
