@@ -24,6 +24,7 @@ copy('index.html');
 copy('assets');
 copy('docs');
 copy('README.md');
+copy('LICENSE');
 for (const f of ['serve.py', 'serve.mjs', 'verify.mjs', 'transformer_lab.py', 'pytorch_cpu.py', 'make_measured.mjs']) {
   copy(path.join('tools', f));
 }
